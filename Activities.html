@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forbidden Sanctuary Province</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+      background-size: 400% 400%;
+      animation: gradientBG 12s ease infinite;
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      color: #333;
+    }
+
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    #message {
+      font-size: 26px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    #access {
+      display: none;
+      margin-top: 30px;
+    }
+
+    input {
+      padding: 12px;
+      font-size: 18px;
+      border: 2px solid #4CAF50;
+      border-radius: 8px;
+      outline: none;
+      width: 250px;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin-left: 10px;
+      background: #4CAF50;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #45a049;
+      transform: scale(1.05);
+    }
+
+    #error {
+      color: red;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+  </style>
+
+</head>
+<body>
+  <div id="message"></div>
+
+  <div id="access">
+    <label style="font-size:20px; font-weight:bold;">Enter Secret Access Code:</label><br><br>
+    <input type="text" id="code" placeholder="Enter code here">
+    <button onclick="checkCode()">Go</button>
+    <div id="error"></div>
+  </div>
+
+  <script>
+    const messages = [
+      "🌌 Forbidden Sanctuary Province, IDAI Universe initializing...",
+      "💻 CragNon Super Computer initializing..."
+    ];
+    let i = 0;
+
+    function showMessages() {
+      if (i < messages.length) {
+        document.getElementById("message").innerText = messages[i];
+        i++;
+        setTimeout(showMessages, 2500);
+      } else {
+        document.getElementById("message").innerText = "";
+        document.getElementById("access").style.display = "block";
+      }
+    }
+
+    function checkCode() {
+      const code = document.getElementById("code").value;
+      if (code === "01919421292") {
+        window.href = "rayaantasnim.github.io/username.github.io-IDAI-company-/";
+      } else {
+        document.getElementById("error").innerText = "❌ Passcode is not correct";
+      }
+    }
+
+    window.onload = showMessages;
+  </script>
+</body>
+</html>
