@@ -81,34 +81,35 @@
     <div id="error"></div>
   </div>
 
-  <script>
-    const messages = [
-      "🌌 Forbidden Sanctuary Province, IDAI Universe initializing...",
-      "💻 CragNon Super Computer initializing..."
-    ];
-    let i = 0;
+<script>
+  const messages = [
+    "🌌 Forbidden Sanctuary Province, IDAI Universe initializing...",
+    "💻 CragNon Super Computer initializing..."
+  ];
+  let i = 0;
 
-    function showMessages() {
-      if (i < messages.length) {
-        document.getElementById("message").innerText = messages[i];
-        i++;
-        setTimeout(showMessages, 2500);
-      } else {
-        document.getElementById("message").innerText = "";
-        document.getElementById("access").style.display = "block";
-      }
+  function showMessages() {
+    if (i < messages.length) {
+      document.getElementById("message").innerText = messages[i];
+      i++;
+      setTimeout(showMessages, 2500);
+    } else {
+      document.getElementById("message").innerText = "";
+      document.getElementById("access").style.display = "block";
     }
+  }
 
-    function checkCode() {
-      const code = document.getElementById("code").value;
-      if (code === "01919421292") {
-        window.href = "rayaantasnim.github.io/username.github.io-IDAI-company-/";
-      } else {
-        document.getElementById("error").innerText = "❌ Passcode is not correct";
-      }
-    }
+function checkCode() {
+  const code = document.getElementById("code").value;
+  if (code === "01919421292") {
+    window.location.href = "Redirect.html";
+  } else {
+    document.getElementById("error").innerText = "❌ Passcode is not correct";
+  }
+}
 
-    window.onload = showMessages;
-  </script>
+  window.onload = showMessages;
+</script>
+
 </body>
 </html>

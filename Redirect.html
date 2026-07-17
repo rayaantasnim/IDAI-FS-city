@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirect</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script>
+    // Auto redirect after 5 seconds
+    setTimeout(function() {
+      window.location.href = "https://rayaantasnim.github.io/IDAI-FS-activities/Activity.html";
+    }, 5000);
+  </script>
+<style>
+/* Global Styles */
+body {
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Card Styling */
+.card {
+  background: linear-gradient(145deg, #2a2a72, #009ffd);
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.8);
+}
+
+/* Title */
+.card-title {
+  font-size: 2rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff9a9e, #fad0c4, #fad390);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Button Styling */
+.btn-warning {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  border: none;
+  border-radius: 50px;
+  padding: 12px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.7);
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  background: linear-gradient(90deg, #24c6dc, #514a9d);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.9);
+  transform: translateY(-3px);
+}
+
+/* Footer */
+.card-footer {
+  font-size: 0.9rem;
+  color: #eee;
+  background: rgba(0, 0, 0, 0.2);
+  border-top: none;
+}
+
+/* Media Query for ≤1100px */
+@media (max-width: 1100px) {
+  body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    padding: 20px;
+  }
+
+  .card {
+    width: 100%;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+  }
+
+  .card-title {
+    font-size: 1.5rem;
+  }
+
+  .btn-warning {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+}
+
+</style>
+</head>
+<body class="bg-dark text-light d-flex align-items-center justify-content-center vh-100">
+
+  <div class="card text-center shadow-lg p-4 bg-gradient" style="max-width: 500px;">
+    <div class="card-body">
+      <h1 class="card-title mb-3">Redirecting...</h1>
+      <p class="card-text mb-4 text-light">
+        You’ll be taken to explore more activities in just a few seconds.
+      </p>
+      <a href="https://rayaantasnim.github.io/IDAI-FS-activities/Activity.html" class="btn btn-warning btn-lg">
+        Click Now to Explore
+      </a>
+    </div>
+    <div class="card-footer text-light">
+      Please wait while we guide you ✨
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
